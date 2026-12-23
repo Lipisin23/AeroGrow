@@ -69,3 +69,7 @@ python -m http.server 8000
 - **Сайт:** [aerogrow.cyber-siberia.top](https://aerogrow.cyber-siberia.top)
 - **Email:** [aero.grow-project@bk.ru](mailto:aero.grow-project@bk.ru)
 - **Локация:** Россия, Новосибирская область, с. Довольное
+
+## Лицензия
+
+Проект распространяется под лицензией **MIT** ([LICENSE](LICENSE)) — при использовании кода обязательно сохраняйте указание автора (Lipisin23).
